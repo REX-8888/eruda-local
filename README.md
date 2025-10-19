@@ -1,2 +1,0 @@
-# eruda-local
-alva erudascript
